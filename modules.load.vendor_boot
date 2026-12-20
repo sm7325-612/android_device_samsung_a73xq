@@ -79,3 +79,4 @@ spi-msm-geni.ko
 qcom-vadc-common.ko
 qcom-spmi-adc5.ko
 rtc-pm8xxx.ko
+qseecom_dlkm.ko
